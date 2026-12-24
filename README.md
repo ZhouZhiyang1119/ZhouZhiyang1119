@@ -1,7 +1,14 @@
+
 <h2 align="center">Hi, I'm Zhiyang Zhou 👋</h2>
 
 <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&center=true&vCenter=true&width=600&lines=AI+Agent+Development;Large+Language+Models;Machine+Learning" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+    <a href="https://coder-zzy.github.io">🌐 Personal Website</a>
+    &nbsp; | &nbsp;
+    <a href="mailto:mr.zhiyangzhou@gmail.com">📧 Email</a>
 </p>
 
 ## About Me
@@ -36,17 +43,6 @@
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-    <img height="165" 
-        src="https://github-readme-stats.vercel.app/api?username=ZhouZhiyang1119&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true"/>
-    <img height="165" 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZhouZhiyang1119&layout=compact&theme=transparent&hide_border=true"/>
-</div>
-
-## Contribution Activity
-
 <div align="center">
     <picture>
         <source media="(prefers-color-scheme: dark)"
@@ -59,10 +55,13 @@
     </picture>
 </div>
 
----
-
-<p align="center">
-    <a href="https://coder-zzy.github.io">🌐 Personal Website</a>
-    &nbsp; | &nbsp;
-    <a href="mailto:mr.zhiyangzhou@gmail.com">📧 Email</a>
-</p>
+<details>
+    <summary>GitHub Statistics</summary>
+    <br/>
+    <div align="center">
+        <img height="165"
+            src="https://github-readme-stats.vercel.app/api?username=ZhouZhiyang1119&show_icons=true&theme=transparent&hide_border=true"/>
+        <img height="165"
+            src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZhouZhiyang1119&layout=compact&theme=transparent&hide_border=true"/>
+    </div>
+</details>
