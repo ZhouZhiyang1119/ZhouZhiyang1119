@@ -1,4 +1,3 @@
-
 <h2 align="center">Hi, I'm Zhiyang Zhou 👋</h2>
 
 <p align="center">
@@ -51,11 +50,12 @@
 <div align="center">
     <picture>
         <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/github-contribution-grid-snake-dark.svg">
+            srcset="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/pacman-contribution-graph-dark.svg">
         <source media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/github-contribution-grid-snake.svg">
-        <img alt="GitHub contribution grid snake animation"
-            src="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/github-contribution-grid-snake.svg">
+            srcset="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/pacman-contribution-graph.svg">
+        <img alt="Pac-Man contribution graph"
+            width="100%"
+            src="https://raw.githubusercontent.com/ZhouZhiyang1119/ZhouZhiyang1119/output/pacman-contribution-graph.svg">
     </picture>
 </div>
 
@@ -64,5 +64,5 @@
 <p align="center">
     <a href="https://coder-zzy.github.io">🌐 Personal Website</a>
     &nbsp; | &nbsp;
-    <a href="mailto:mr_zhiyangzhou@163.com">📧 Email</a>
+    <a href="mailto:mr.zhiyangzhou@gmail.com">📧 Email</a>
 </p>
